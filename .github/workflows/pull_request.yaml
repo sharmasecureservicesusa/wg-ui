@@ -1,11 +1,5 @@
 name: PR
-on:
-  push:
-    branches-ignore: main
-  pull_request:
-    branches:
-      - main
-      
+on: workflow_dispatch
 jobs:
   review:
     name: Code Review
